@@ -1,9 +1,9 @@
 {
     "owner": {
         "username": "mizcanscripts",
-        "email": "me@example.com"
+        "email": "akioishikawa4@gmail.com"
     },
     "records": {
-        "CNAME": "github-username.github.io"
+        "CNAME": "test-domain.github.io"
     }
 }
